@@ -8,7 +8,7 @@
     * hand pose
     * VR交互框架
 
-* Final IK
+* [Final IK](https://assetstore.unity.com/packages/tools/animation/final-ik-14290)
     
     使用功能：
     * VR full-body IK（针对玩家Avatar）
