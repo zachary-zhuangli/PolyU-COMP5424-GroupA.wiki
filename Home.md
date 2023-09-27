@@ -1,3 +1,3 @@
 * [Design & Plan](Design-&-Plan)
-* [Dev Spec](Dev-Spec)
+* [DevOps Spec](DevOps-Spec)
 * [Code Structure](Code-Structure)
